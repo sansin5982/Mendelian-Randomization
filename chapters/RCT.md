@@ -1,5 +1,4 @@
-Chapter 4: Randomized Controlled Trials, Natural Experiments and
-Mendelian Randomization
+Chapter 4: RCTs, Natural Experiments and Mendelian Randomization
 ================
 
 # Why compare these study designs?
