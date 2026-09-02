@@ -8,6 +8,6 @@ Chapters:
 - [Mendelian Inheritance and Natural Genetic
   Variation](chapters/Mendelian-Inheritance)
 - [RCT, Natural Experiments and Mendelian Randomization](chapters/RCT)
-- [Mendelian Randomization](chapters/Mendelian-Randomization)
+- [The Three MR Assumptions](chapters/MR-Assumptions)
 - [MR Practical](chapters/MR-Practical)
 - [Standardizing and harmonizing GWAS SumStats](chapters/Harmonizing)
