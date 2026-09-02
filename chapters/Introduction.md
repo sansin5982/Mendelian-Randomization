@@ -180,19 +180,31 @@ Assume that one genetic variant has the following associations:
 For a single genetic instrument, the causal estimate can be approximated
 with the Wald ratio:
 
+For a single genetic instrument, the causal estimate can be calculated
+using the **Wald ratio**:
+
 $$\widehat{\beta}_{MR}
 =
-\frac{\beta_{G\rightarrow Y}}
-     {\beta_{G\rightarrow X}}
+\frac{\beta_{G \rightarrow Y}}
+     {\beta_{G \rightarrow X}}
 =
 \frac{0.08}{0.20}
-=0.40$$
+=
+0.40$$
+
+where:
+
+- $\beta_{G \rightarrow Y}$ is the genetic variant’s effect on the
+  outcome.
+- $\beta_{G \rightarrow X}$ is the genetic variant’s effect on the
+  exposure.
+- $\widehat{\beta}_{MR}$ is the estimated causal effect.
 
 This represents an estimated increase of 0.40 in the log odds of
 coronary heart disease per 1 mmol/L genetically predicted increase in
 LDL-C. For a binary outcome, we can exponentiate the estimate:
 
-$$\exp(0.40) \approx 1.49$$
+$$\text{Odds Ratio} = \exp(0.40) \approx 1.49$$
 
 The corresponding odds ratio is approximately 1.49. In plain language,
 the estimated odds are about 49% higher per 1 mmol/L genetically
