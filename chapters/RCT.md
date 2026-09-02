@@ -25,20 +25,6 @@ source of variation that is less connected to these confounders:
 All three can strengthen causal reasoning. However, they answer
 different versions of a question and rely on different assumptions.
 
-## Learning objectives
-
-After completing this chapter, you should be able to:
-
-1.  Explain why random assignment helps control confounding.
-2.  Describe the main components of an RCT.
-3.  Explain what a natural experiment is.
-4.  Describe why MR is sometimes called a natural experiment.
-5.  Compare the exposure contrasts created by RCTs and MR.
-6.  Explain intention-to-treat and per-protocol effects in simple
-    language.
-7.  Recognize why RCT and MR estimates may have different magnitudes.
-8.  Use triangulation to combine evidence from different designs.
-
 # The counterfactual problem
 
 A causal question compares two possible situations for the same person:
