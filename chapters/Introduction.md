@@ -183,7 +183,7 @@ with the Wald ratio:
 $$\hat{\beta}_{\text{MR}}
 =
 \frac{\text{Effect of G on Y}}
-     {\text{Effect of G on X}}
+{\text{Effect of G on X}}
 =
 \frac{0.08}{0.20}
 =
@@ -194,7 +194,7 @@ Here:
 - $G$ = genetic variant
 - $X$ = exposure
 - $Y$ = outcome
-- $\hat{\beta}_{\text{MR}}$ = estimated causal effect
+- $\hat{\beta}_{\text{MR}}$ = estimated causal-effect estimate
 
 This represents an estimated increase of 0.40 in the log odds of
 coronary heart disease per 1 mmol/L genetically predicted increase in
