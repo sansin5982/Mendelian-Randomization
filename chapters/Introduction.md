@@ -33,19 +33,6 @@ help separate causation from ordinary association.
 > **Central question:** If we could change the exposure, would the
 > outcome also change?
 
-## Learning objectives
-
-After completing this chapter, you should be able to:
-
-1.  Distinguish association from causation.
-2.  Explain confounding and reverse causation in simple language.
-3.  Describe the basic idea of Mendelian randomization.
-4.  Identify the genetic instrument, exposure and outcome in an MR
-    question.
-5.  Explain why MR can be useful when a randomized controlled trial is
-    difficult.
-6.  State what an MR result can and cannot establish.
-
 # Association is not necessarily causation
 
 Suppose a study finds that people who carry cigarette lighters have a

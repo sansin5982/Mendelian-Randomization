@@ -23,20 +23,6 @@ correct.
 > Establishing why they move together requires additional assumptions,
 > suitable study designs and subject-matter knowledge.
 
-## Learning objectives
-
-After completing this chapter, you should be able to:
-
-1.  Explain association and causation in plain language.
-2.  Distinguish correlation from the broader idea of association.
-3.  Describe the counterfactual idea behind a causal effect.
-4.  Explain confounding and reverse causation.
-5.  Distinguish a confounder from a mediator and a collider.
-6.  Demonstrate how confounding can change an observed result.
-7.  Explain why statistical adjustment does not solve every causal
-    problem.
-8.  Describe why these problems motivate Mendelian randomization.
-
 # Association, correlation and causation
 
 These three terms are related but do not mean the same thing.

@@ -5,7 +5,8 @@ Chapters:
 - [Introduction](chapters/Introduction)
 - [Association, Causation, Confounding and
   Reverse-Causation](chapters/Association-Causation-Confounding-Reverse-Causation)
-- [Mendel’s Law](chapters/Mendel-Law)
+- [Mendelian Inheritance and Natural Genetic
+  Variation](chapters/Mendelian-Inheritance)
 - [Randomized Controlled Trials (RCTs)](chapters/RCT)
 - [Mendelian Randomization](chapters/Mendelian-Randomization)
 - [MR Practical](chapters/MR-Practical)
