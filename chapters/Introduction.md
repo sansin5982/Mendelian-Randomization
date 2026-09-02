@@ -180,21 +180,14 @@ Assume that one genetic variant has the following associations:
 For a single genetic instrument, the causal estimate can be approximated
 with the Wald ratio:
 
-$$\hat{\beta}_{\text{MR}}
-=
-\frac{\text{Effect of G on Y}}
-{\text{Effect of G on X}}
-=
-\frac{0.08}{0.20}
-=
-0.40$$
+$$\text{MR estimate} = \frac{\text{Effect of G on Y}}{\text{Effect of G on X}} = \frac{0.08}{0.20} = 0.40$$
 
 Here:
 
-- $G$ = genetic variant
-- $X$ = exposure
-- $Y$ = outcome
-- $\hat{\beta}_{\text{MR}}$ = estimated causal-effect estimate
+- **G** = genetic variant
+- **X** = exposure
+- **Y** = outcome
+- **MR Estimate** = estimated causal effect
 
 This represents an estimated increase of 0.40 in the log odds of
 coronary heart disease per 1 mmol/L genetically predicted increase in
