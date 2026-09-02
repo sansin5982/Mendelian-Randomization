@@ -24,23 +24,6 @@ The three core assumptions are:
 These ideas are the foundation of every MR analysis, from a single-SNP
 study to a large two-sample analysis using hundreds of variants.
 
-## Learning objectives
-
-After completing this chapter, you should be able to:
-
-1.  Explain what an instrumental variable is.
-2.  Identify the instrument, exposure, outcome and confounders in an MR
-    question.
-3.  Explain each core assumption in layman terms.
-4.  Recognize valid and invalid pathways in a causal diagram.
-5.  Explain weak-instrument bias.
-6.  Distinguish vertical from horizontal pleiotropy.
-7.  Describe common causes of assumption violations.
-8.  Explain which assumptions can be checked and which cannot be proven
-    from data alone.
-9.  Interpret a simple single-variant MR estimate.
-10. Build an assumption checklist for a real study.
-
 # What is an instrumental variable?
 
 An **instrumental variable (IV)** is a variable used to isolate a part

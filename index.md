@@ -9,5 +9,5 @@ Chapters:
   Variation](chapters/Mendelian-Inheritance)
 - [RCT, Natural Experiments and Mendelian Randomization](chapters/RCT)
 - [The Three MR Assumptions](chapters/MR-Assumptions)
-- [MR Practical](chapters/MR-Practical)
+- [Designing an MR Study](chapters/Designing-an-MR-Study)
 - [Standardizing and harmonizing GWAS SumStats](chapters/Harmonizing)
