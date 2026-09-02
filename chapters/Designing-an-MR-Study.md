@@ -566,30 +566,6 @@ prescribing a particular drug for a fixed duration.
 - Use scripts for every transformation.
 - Export a table listing every variant and exclusion reason.
 
-# Suggested GitHub repository structure
-
-``` text
-MR-project/
-├── README.md
-├── protocol/
-│   └── protocol.md
-├── data-raw/
-│   └── README.md
-├── data-processed/
-├── R/
-│   ├── 01_select_instruments.R
-│   ├── 02_harmonize_data.R
-│   ├── 03_primary_analysis.R
-│   └── 04_sensitivity_analysis.R
-├── results/
-│   ├── tables/
-│   └── figures/
-├── docs/
-├── references/
-├── renv.lock
-└── LICENSE
-```
-
 Do not upload restricted individual-level data or access tokens. For
 data that cannot be shared, provide instructions, source identifiers and
 a reproducible description of how authorized users can obtain them.

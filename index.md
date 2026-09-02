@@ -10,4 +10,3 @@ Chapters:
 - [RCT, Natural Experiments and Mendelian Randomization](chapters/RCT)
 - [The Three MR Assumptions](chapters/MR-Assumptions)
 - [Designing an MR Study](chapters/Designing-an-MR-Study)
-- [Standardizing and harmonizing GWAS SumStats](chapters/Harmonizing)
