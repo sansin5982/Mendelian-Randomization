@@ -12,3 +12,4 @@ Chapters:
 - [Designing an MR Study](chapters/Designing-an-MR-Study)
 - [GWAS Summary Statistics and Genetic
   Instruments](chapters/GWAS-Summary-Statistics-and-Genetic-Instruments)
+- [Data Harmonization for MR](chapters/Data-Harmonization-for-MR)

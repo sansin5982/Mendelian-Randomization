@@ -26,21 +26,6 @@ A researcher must understand:
 A perfectly executed analysis of misunderstood columns will still
 produce the wrong result.
 
-## Learning objectives
-
-After completing this chapter, you should be able to:
-
-1.  Explain what GWAS summary statistics contain.
-2.  Identify essential variant, allele and association columns.
-3.  Interpret beta, standard error, P value and effect-allele frequency.
-4.  Distinguish effects for continuous and binary traits.
-5.  Perform basic summary-statistic quality checks in R.
-6.  Apply a pre-specified exposure-association threshold.
-7.  Explain linkage-disequilibrium clumping.
-8.  Estimate approximate single-SNP instrument strength.
-9.  Distinguish genome-wide, cis and trans instruments.
-10. Document every stage of instrument selection.
-
 # What is a GWAS?
 
 A genome-wide association study tests genetic variants across the genome
