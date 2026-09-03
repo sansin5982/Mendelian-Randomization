@@ -10,3 +10,5 @@ Chapters:
 - [RCT, Natural Experiments and Mendelian Randomization](chapters/RCT)
 - [The Three MR Assumptions](chapters/MR-Assumptions)
 - [Designing an MR Study](chapters/Designing-an-MR-Study)
+- [GWAS Summary Statistics and Genetic
+  Instruments](chapters/GWAS-Summary-Statistics-and-Genetic-Instruments)
