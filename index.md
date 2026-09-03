@@ -21,3 +21,4 @@ Chapters:
   Colocalization](chapters/Directionality-and-Colocalization)
 - [Advanced Mendelian
   Randomization](chapters/Advanced-Mendelian-Randomization)
+- [Complete MR Analysis using R](chapters/Complete-MR-Analysis-in-R)
