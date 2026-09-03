@@ -13,3 +13,5 @@ Chapters:
 - [GWAS Summary Statistics and Genetic
   Instruments](chapters/GWAS-Summary-Statistics-and-Genetic-Instruments)
 - [Data Harmonization for MR](chapters/Data-Harmonization-for-MR)
+- [Estimating Causal Effects](chapters/Estimating-Causal-Effects)
+- [Sensitivity Methods](chapters/Sensitivity-Methods)
