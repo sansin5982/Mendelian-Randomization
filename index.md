@@ -15,3 +15,5 @@ Chapters:
 - [Data Harmonization for MR](chapters/Data-Harmonization-for-MR)
 - [Estimating Causal Effects](chapters/Estimating-Causal-Effects)
 - [Sensitivity Methods](chapters/Sensitivity-Methods)
+- [Diagnosing Unreliable
+  Results](chapters/Diagnosing-Unreliable-Results)
