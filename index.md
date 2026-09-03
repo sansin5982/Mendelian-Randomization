@@ -19,3 +19,5 @@ Chapters:
   Results](chapters/Diagnosing-Unreliable-Results)
 - [Directionality and
   Colocalization](chapters/Directionality-and-Colocalization)
+- [Advanced Mendelian
+  Randomization](chapters/Advanced-Mendelian-Randomization)
