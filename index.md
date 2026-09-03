@@ -17,3 +17,5 @@ Chapters:
 - [Sensitivity Methods](chapters/Sensitivity-Methods)
 - [Diagnosing Unreliable
   Results](chapters/Diagnosing-Unreliable-Results)
+- [Directionality and
+  Colocalization](chapters/Directionality-and-Colocalization)
