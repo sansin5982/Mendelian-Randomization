@@ -1,8 +1,8 @@
 theme: jekyll-theme-cayman
 
 # Navigation (Optional)
-title: "Machine Learning Fundamentals"
-description: "Machine Learning for Layman"
+title: "Mendelian Randomization Fundamentals"
+description: "Mendelian Randomization Fundamentals"
 
 # Enable navigation links
 include:
